@@ -10,19 +10,27 @@
 
 ## 安装
 
-### 方式 A：命令行（推荐）
+先完全退出 DeepSeek Harness Desktop，再在 PowerShell 中执行（把 `desktop` 换成你要安装的 profile 名）。`dsh` 通常位于 `C:\Users\admin\AppData\Local\Programs\DeepSeek Harness\resources\runtime\cli\bin\dsh.cmd`，已加入 PATH 时可直接运行。
 
-先完全退出 DeepSeek Harness Desktop，再在 PowerShell 中执行（把 `desktop` 换成你要安装的 profile 名）：
+### 方式 A：从 GitHub 安装（推荐）
 
 ```powershell
-dsh plugin --profile desktop add "link:D:\UserData\Documents\高中物理\physics-models-dsh"
+dsh plugin --profile desktop add "https://codeload.github.com/msh8151/dsh-wuli-models/tar.gz/refs/heads/main"
 ```
 
-`dsh` 通常位于 `C:\Users\admin\AppData\Local\Programs\DeepSeek Harness\resources\runtime\cli\bin\dsh.cmd`，已加入 PATH 时可直接运行。安装后重新打开 Harness，在 **Plugins** 中应看到「高中物理模型教练 / Physics Model Coach」，且 `wuli-models` 行为启用状态。
+本机可直接访问 `github.com` 时，也可以简写为 `github:msh8151/dsh-wuli-models`。
 
-### 方式 B：Plugin Manager 本地目录
+### 方式 B：本地目录 / `link:` 安装
 
-打开 DeepSeek Harness 的 **Plugins → Add plugin**，选择本插件所在目录。
+从 GitHub 下载 ZIP 并解压，或 `git clone https://github.com/msh8151/dsh-wuli-models.git` 后：
+
+```powershell
+dsh plugin --profile desktop add "link:<dsh-wuli-models 目录的绝对路径>"
+```
+
+也可以在 DeepSeek Harness 的 **Plugins → Add plugin** 中选择本插件所在目录。
+
+安装后重新打开 Harness，在 **Plugins** 中应看到「高中物理模型教练 / Physics Model Coach」，且 `wuli-models` 行为启用状态。
 
 ## 验证
 
