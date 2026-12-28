@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="640" height="300" viewBox="0 0 640 300" role="img" aria-label="Physics Model Coach: an inclined-plane model card, a stack of model cards, and a four-option identification question with a progress check">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b1220"/>
+      <stop offset="0.55" stop-color="#14284a"/>
+      <stop offset="1" stop-color="#0c3b5e"/>
+    </linearGradient>
+    <linearGradient id="panel" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff" stop-opacity="0.12"/>
+      <stop offset="1" stop-color="#ffffff" stop-opacity="0.05"/>
+    </linearGradient>
+    <linearGradient id="amber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fde68a"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+    <linearGradient id="cyan" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#38bdf8"/>
+      <stop offset="1" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+
+  <rect width="640" height="300" fill="url(#bg)"/>
+  <circle cx="58" cy="36" r="72" fill="#38bdf8" fill-opacity="0.08"/>
+  <circle cx="596" cy="270" r="96" fill="#6366f1" fill-opacity="0.10"/>
+
+  <!-- Left: inclined-plane model card -->
+  <rect x="32" y="40" width="212" height="220" rx="20" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <rect x="52" y="58" width="52" height="8" rx="4" fill="#7dd3fc" fill-opacity="0.85"/>
+  <circle cx="216" cy="62" r="5" fill="#fbbf24"/>
+  <path d="M54 222 L220 222 L220 128 Z" fill="#7dd3fc" fill-opacity="0.14" stroke="#e0f2fe" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(137 177) rotate(-29.6)">
+    <rect x="-18" y="-29" width="36" height="27" rx="5" fill="url(#amber)" stroke="#fff7ed" stroke-width="2.5"/>
+  </g>
+  <path d="M86 202 L128 178" fill="none" stroke="#38bdf8" stroke-width="5" stroke-linecap="round"/>
+  <path d="M133 175 L120 175.5 L124 184 Z" fill="#38bdf8"/>
+  <path d="M176 214 L176 188" fill="none" stroke="#f87171" stroke-width="4" stroke-linecap="round"/>
+  <path d="M176 182 L171 193 L181 193 Z" fill="#f87171"/>
+  <path d="M52 242 L224 242" stroke="#ffffff" stroke-opacity="0.25" stroke-width="2" stroke-linecap="round"/>
+
+  <!-- Middle: stacked model cards -->
+  <rect x="268" y="40" width="168" height="220" rx="20" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <g>
+    <rect x="286" y="62" width="132" height="48" rx="12" fill="#0f172a" fill-opacity="0.45" stroke="#7dd3fc" stroke-width="2"/>
+    <rect x="298" y="76" width="22" height="20" rx="6" fill="url(#amber)"/>
+    <rect x="330" y="76" width="68" height="6" rx="3" fill="#e2e8f0" fill-opacity="0.9"/>
+    <rect x="330" y="89" width="48" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.8"/>
+  </g>
+  <g>
+    <rect x="286" y="122" width="132" height="48" rx="12" fill="#0f172a" fill-opacity="0.38" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+    <rect x="298" y="136" width="22" height="20" rx="6" fill="#38bdf8"/>
+    <rect x="330" y="136" width="60" height="6" rx="3" fill="#e2e8f0" fill-opacity="0.75"/>
+    <rect x="330" y="149" width="42" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.7"/>
+  </g>
+  <g>
+    <rect x="286" y="182" width="132" height="48" rx="12" fill="#0f172a" fill-opacity="0.38" stroke="#ffffff" stroke-opacity="0.22" stroke-width="1.5"/>
+    <rect x="298" y="196" width="22" height="20" rx="6" fill="#a78bfa"/>
+    <rect x="330" y="196" width="64" height="6" rx="3" fill="#e2e8f0" fill-opacity="0.75"/>
+    <rect x="330" y="209" width="38" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.7"/>
+  </g>
+
+  <!-- Right: four-option identification question -->
+  <rect x="456" y="40" width="152" height="220" rx="20" fill="url(#panel)" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <rect x="474" y="60" width="80" height="7" rx="3.5" fill="#e2e8f0" fill-opacity="0.75"/>
+  <rect x="474" y="74" width="56" height="5" rx="2.5" fill="#94a3b8" fill-opacity="0.7"/>
+
+  <rect x="474" y="96" width="116" height="28" rx="14" fill="url(#cyan)"/>
+  <circle cx="488" cy="110" r="6" fill="#ffffff"/>
+  <path d="M485 110 L487.5 112.5 L491.5 107.5" fill="none" stroke="#1d4ed8" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="500" y="107" width="66" height="6" rx="3" fill="#ffffff" fill-opacity="0.92"/>
+
+  <rect x="474" y="134" width="116" height="28" rx="14" fill="#0f172a" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="488" cy="148" r="5.5" fill="none" stroke="#cbd5e1" stroke-opacity="0.8" stroke-width="2"/>
+  <rect x="500" y="145" width="58" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.7"/>
+
+  <rect x="474" y="172" width="116" height="28" rx="14" fill="#0f172a" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="488" cy="186" r="5.5" fill="none" stroke="#cbd5e1" stroke-opacity="0.8" stroke-width="2"/>
+  <rect x="500" y="183" width="50" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.7"/>
+
+  <rect x="474" y="210" width="116" height="28" rx="14" fill="#0f172a" fill-opacity="0.35" stroke="#ffffff" stroke-opacity="0.2" stroke-width="1.5"/>
+  <circle cx="488" cy="224" r="5.5" fill="none" stroke="#cbd5e1" stroke-opacity="0.8" stroke-width="2"/>
+  <rect x="500" y="221" width="62" height="6" rx="3" fill="#cbd5e1" fill-opacity="0.7"/>
+</svg>

@@ -1,0 +1,7 @@
+# dsh-wuli-models：高中物理模型教练（Host-only bundle）
+# 安装：dsh plugin --profile <profile> add link:<本目录绝对路径>
+# 或在 DeepSeek Harness 的 Plugins > Add plugin 里选择本目录。
+- insert:
+    - id: wuli-models
+      name: dsh-wuli-models
+      config: {}

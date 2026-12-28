@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128" role="img" aria-label="High-school physics model coach">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#172554"/>
+      <stop offset="0.55" stop-color="#1d4ed8"/>
+      <stop offset="1" stop-color="#0ea5e9"/>
+    </linearGradient>
+    <linearGradient id="block" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#fef3c7"/>
+      <stop offset="1" stop-color="#f59e0b"/>
+    </linearGradient>
+  </defs>
+  <rect width="128" height="128" rx="28" fill="url(#bg)"/>
+  <circle cx="64" cy="64" r="48" fill="none" stroke="#ffffff" stroke-opacity="0.16" stroke-width="2"/>
+  <ellipse cx="34" cy="34" rx="14" ry="6" fill="none" stroke="#bae6fd" stroke-opacity="0.75" stroke-width="2.5" transform="rotate(-32 34 34)"/>
+  <circle cx="42" cy="27" r="3" fill="#e0f2fe"/>
+  <path d="M18 98 L108 98 L108 44 Z" fill="#ffffff" fill-opacity="0.14" stroke="#ffffff" stroke-width="4" stroke-linejoin="round"/>
+  <g transform="translate(60 72) rotate(-31.8)">
+    <rect x="-17" y="-27" width="34" height="26" rx="5" fill="url(#block)" stroke="#ffffff" stroke-width="3"/>
+  </g>
+  <path d="M36 86 L66 68.5" fill="none" stroke="#7dd3fc" stroke-width="5" stroke-linecap="round"/>
+  <path d="M70 66 L59 66.5 L62.5 73.5 Z" fill="#7dd3fc"/>
+</svg>

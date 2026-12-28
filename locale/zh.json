@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "高中物理模型教练",
+    "description": "高中物理模型教练：离线内置 29 个高频模型卡片与 44 道模型识别题，提供 wuli_catalog、wuli_card、wuli_identify、wuli_progress 四个工具，/wuli、/wuli-id、/wuli-progress 三个命令，以及按「探测水平 → 制定计划 → 逐模型讲解 → 记录进度」教学的 wuli-coach 技能。学习进度按项目保存在当前工作目录的 .dsh/wuli-progress.json；离线交互演示用浏览器打开项目下的 web/index.html。全部模型数据随插件打包，不联网。",
+    "detail": "docs/DETAIL.zh.md"
+  }
+}
