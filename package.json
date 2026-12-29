@@ -1,8 +1,8 @@
 {
   "name": "dsh-wuli-models",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "private": true,
-  "description": "DeepSeek Harness 插件：高中物理模型教练，内置 29 个模型卡片与 44 道识别题，提供 AI 教练教学流程与学习进度记录。",
+  "description": "DeepSeek Harness 插件：高中物理模型教练，内置 29 个模型卡片与 44 道识别题，提供 AI 教练教学流程、带图题目卡、交互式解题网页与学习进度记录。",
   "repository": {
     "type": "git",
     "url": "https://github.com/msh8151/dsh-wuli-models.git"
@@ -32,6 +32,7 @@
     "index.js",
     "lib/",
     "data/",
+    "web/",
     "locale/*.json",
     "docs",
     "icon.svg",

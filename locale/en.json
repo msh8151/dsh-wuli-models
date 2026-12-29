@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Physics Model Coach",
-    "description": "High-school physics model coach: 29 model cards and 44 model-identification items bundled offline. Adds the wuli_catalog, wuli_card, wuli_identify and wuli_progress tools, the /wuli, /wuli-id and /wuli-progress commands, and the wuli-coach teaching skill (probe level, plan, teach model by model, record progress). Progress is saved per project in .dsh/wuli-progress.json; the interactive demos open offline from web/index.html in the project folder.",
+    "description": "High-school physics model coach: 29 model cards, 44 model-identification items and an offline interactive demo web app bundled. Adds the wuli_catalog, wuli_card, wuli_identify, wuli_question, wuli_solution and wuli_progress tools, the /wuli, /wuli-id, /wuli-solve and /wuli-progress commands, and the wuli-coach teaching skill (probe level, plan, teach model by model, record progress). Every worked solution is rendered as an offline interactive solution page (step-by-step unlock, hints, quizzes, final answer; figures are required whenever the problem references a diagram), and diagram questions can be rendered as offline question-card pages. Progress is saved per project in .dsh/wuli-progress.json; solution pages and question cards are saved in .dsh/wuli-solutions/ and .dsh/wuli-questions/.",
     "detail": "docs/DETAIL.md"
   }
 }
