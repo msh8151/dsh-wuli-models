@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "高中物理模型教练",
-    "description": "高中物理模型教练：离线内置 29 个模型卡片、44 道模型识别题和交互式演示网页。提供 wuli_catalog、wuli_card、wuli_identify、wuli_question、wuli_solution、wuli_progress 六个工具，/wuli、/wuli-id、/wuli-solve、/wuli-progress 四个斜杠命令，以及 wuli-coach 教学技能（探测水平 → 制定计划 → 逐模型讲解 → 记录进度）。出题或解题的解答以离线交互式解题网页呈现（分步解锁 + 提示 + 自测 + 最终答案；题目涉及图示时必须用 figures 带图），带图题目可生成离线题目卡网页。学习进度按项目保存在 .dsh/wuli-progress.json，解题网页与题目卡保存在 .dsh/wuli-solutions/ 与 .dsh/wuli-questions/。",
+    "description": "高中物理模型教练：离线内置 29 个模型卡片、44 道模型识别题和交互式演示网页。提供 wuli_catalog、wuli_card、wuli_identify、wuli_question、wuli_solution、wuli_progress 六个工具，/wuli、/wuli-id、/wuli-solve、/wuli-progress 四个斜杠命令，以及 wuli-coach 教学技能（探测水平 → 制定计划 → 逐模型讲解 → 记录进度）。出题或解题的解答以离线交互式解题网页呈现（分步解锁 + 提示 + 自测 + 最终答案；题目涉及图示时必须用 figures 带图），带图题目可生成离线题目卡网页。学习进度按项目保存在 .dsh/wuli-progress.json，解题网页与题目卡保存在 .dsh/wuli-solutions/ 与 .dsh/wuli-questions/。安装后在 DSH 侧边栏出现「物理模型」面板：可离线搜索、按分类浏览 29 张模型卡片（识别特征、物理本质、核心规律、方程、步骤、变式、易错点、典型例题），并一键把 /wuli 等指令填进新对话输入框。",
     "detail": "docs/DETAIL.zh.md"
   }
 }

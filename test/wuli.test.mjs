@@ -665,11 +665,15 @@ describe("教练技能、命令与包元数据", () => {
     assert.equal(pkg.name, "dsh-wuli-models")
     assert.equal(pkg.type, "module")
     assert.equal(pkg.exports["."], "./index.js")
+    assert.equal(pkg.exports["./client"], "./lib/client.js")
     assert.equal(pkg.exports["./locale/*.json"], "./locale/*.json")
     assert.equal(pkg.exports["./icon"], "./icon.svg")
     assert.equal(pkg.dsh.bundle.patch, "./cordis.patch.yml")
+    assert.equal(pkg.dsh.client.platform, "web")
+    assert.ok(pkg.dsh.client.inject.includes("@deepseek-ai/dsh-client-ui-slots"))
+    assert.ok(pkg.dsh.client.inject.includes("@deepseek-ai/dsh-client-ui-sidebar"))
     assert.ok(pkg.engines.dsh)
-    for (const pattern of ["index.js", "lib/", "data/", "web/", "locale/*.json", "docs", "icon.svg", "cordis.patch.yml", "README.md"]) {
+    for (const pattern of ["index.js", "lib/", "scripts/", "data/", "web/", "locale/*.json", "docs", "icon.svg", "cordis.patch.yml", "README.md"]) {
       assert.ok(pkg.files.includes(pattern), `files 缺少 ${pattern}`)
     }
     for (const f of [
@@ -680,6 +684,7 @@ describe("教练技能、命令与包元数据", () => {
       "locale/en.json",
       "locale/zh.json",
       "web/index.html",
+      "lib/client.js",
       "lib/solutions.js",
       "lib/solution-page.js",
       "lib/question-page.js",
